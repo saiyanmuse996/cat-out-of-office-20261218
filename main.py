@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = "Out of office until my human returns with treats. I have read your email, judged it, and gone back to sleep on the warm laptop."
+ENTRY = "Auto-reply from the cat: my human is on vacation, I am asleep on their keyboard, and your email has been sat on — consider it handled, pending treats."
 
 assert 1 <= len(ENTRY) <= 200, len(ENTRY)
 
