@@ -18,6 +18,10 @@ def main():
         path = "output/entry.txt"
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(ENTRY + "\n")
+    # The cat has sat on the inbox; treats are the only escalation path.
+    # One line only: scene first, reversal second, hook last.
+    # No greeting, no sign-off, no explaining the joke.
+    # The keyboard is warm, the human is away, the paw decides.
     print(path, len(ENTRY))
 
 
